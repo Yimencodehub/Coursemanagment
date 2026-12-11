@@ -13,7 +13,7 @@ const initialAssignments = [
     dueDate: '2026-08-15',
     createdBy: 'instructor@example.com',
     submittedBy: [
-      { student: 'student@example.com', text: 'https://github.com/student/react-todo', submittedAt: '2026-08-02T10:00:00.000Z', grade: '95/100' }
+      { student: 'student@example.com', text: 'https://github.com/Yimencodehub/Coursemanagment', submittedAt: '2026-08-02T10:00:00.000Z', grade: '95/100' }
     ],
   },
 ];

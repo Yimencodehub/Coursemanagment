@@ -1,6 +1,10 @@
 {
   "name": "course-management-system-server",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yimencodehub/Coursemanagment"
+  },
   "type": "module",
   "scripts": {
     "dev": "node app.js"
